@@ -435,3 +435,63 @@ body {
     transform: rotate(360deg);
   }
 }
+
+/* Header layout */
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* Left title */
+.header-left {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Subtitle */
+.sub-header {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Right side */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Created by text */
+.created-by {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* LinkedIn badge */
+.linkedin-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  background: #0a66c2;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+
+  border-radius: 6px;
+  text-decoration: none;
+
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.linkedin-link:hover {
+  background: #004182;
+  transform: translateY(-1px);
+}

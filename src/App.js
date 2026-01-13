@@ -98,7 +98,28 @@ function App() {
 
     return (
         <div className="app">
-            <header className="header">🎨 The Apparel Gallery</header>
+            <header className="header-container">
+                <div className="header-left">
+                    🎨 The Apparel Gallery
+                    <div className="sub-header">
+                        Find • Like • Shortlist Designs
+                    </div>
+                </div>
+
+                <div className="header-right">
+                    <span className="created-by">Created by Vignesh P</span>
+                    <a
+                        href="https://www.linkedin.com/in/vigneshpshetty/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="linkedin-link"
+                        title="View LinkedIn profile"
+                    >
+                        in
+                    </a>
+                </div>
+            </header>
+
 
             {/* Top Controls */}
             <div className="top-controls">
