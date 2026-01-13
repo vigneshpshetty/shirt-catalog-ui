@@ -82,9 +82,18 @@ function App() {
         if (showWishlist && !wishlist.includes(shirt.id)) return false;
 
         if (search) {
-            const terms = search.toLowerCase().split(/\s+/).filter(Boolean);
-            if (!terms.some((t) => shirt.id.toLowerCase().includes(t))) return false;
+            const terms = search
+                .toLowerCase()
+                .split(/\s+/)
+                .map((t) => t.trim())
+                .filter(Boolean);
+
+            // Exact match only
+            if (!terms.includes(shirt.id.toLowerCase())) {
+                return false;
+            }
         }
+
 
         if (!selectedColors.length) return true;
 
